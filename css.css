@@ -1,0 +1,82 @@
+body {
+    background-color: #000;
+    color: white;
+    font-family: "Manrope", sans-serif;
+}
+
+header {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    color: #bdbdbd;
+}
+
+button {
+    background-color: #D23166;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
+.black {
+    background-color: #000000;
+
+}
+
+.card {
+    background-color: #151515;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.pink {
+    color: #D23166;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+span {
+    color: gray;
+}
+
+.bebra {
+    color: #ffffff;
+}
+
+.pinkk {
+
+    font-family: "Hind Madurai", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: rgba(250, 250, 250, 1);
+
+    width: 125px;
+    height: 49px;
+    background-color: rgba(210, 49, 102, 1);
+    border: none;
+    border-radius: 5px;
+}
+
+.pinky {
+    color: #D23166;
+}
+
+input {
+    border-radius: 20px;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+}
